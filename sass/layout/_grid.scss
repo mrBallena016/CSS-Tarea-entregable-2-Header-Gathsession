@@ -1,0 +1,125 @@
+@use '../abstracts/variables' as *;
+
+@use '../abstracts/mixins' as *;
+
+main{
+    .content{
+        height: 781px;
+
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        .informacion{
+            margin-top:42px;
+            width:784px ;
+            height:539px;
+            margin-bottom:144px;
+            .title{
+                width: 92%;
+                height: 303px;
+                font-family: $text-h1;
+                font-size: 80px;
+                font-weight: bold;
+                color:white;
+                margin-bottom: 24px;
+            }
+            .subtitle{
+                width: 658px;
+                height: 120px;
+                font-family: $text-normal;
+                font-size: 24px;
+                color:white;
+                opacity: 0.5;
+                margin-bottom: 24px;
+                line-height: 40px;
+                margin-bottom: 32px;
+            }
+        }
+        .options{
+            display: flex;
+            gap: 32px;
+            align-items: center;
+            .btn{
+                @include button();
+            }
+            .normal{
+                font-family: $text-normal;
+                font-size: 18px;
+                color: white;
+            }
+        }
+        .imagenes{
+            grid-row: 1/3;
+            grid-column: 2/3;
+            background-image: 
+            url(../img/ellipse_up.svg),
+            url(../img/ellipse_back.svg);
+            background-repeat:no-repeat,no-repeat ;
+            background-size: 100%,100%;
+            background-position: 
+            0px 59px,
+            246px 336px
+            ;
+            position:relative;
+            
+            .personas{
+                
+                height: 100%;
+                top:0;
+                left:0;
+                
+                background-image: 
+                url(../img/black_man.svg),
+                url(../img/asiatica.svg),
+                url(../img/black_woman.svg),
+                url(../img/redhair.svg),
+                url(../img/glases_orange.svg)
+
+                ;
+                background-position: 
+                0px 0px,
+                272px 0px,
+                544px 136px,
+                0px 541px,
+                272px 272px
+                ;
+               
+                background-repeat:no-repeat;
+                
+            }
+        }
+        .articulo{
+            display: flex;
+            gap:48px;
+            align-items: center;
+
+            article{
+                width: 190px;
+                height:64px;
+                display: flex;
+                align-items: center;
+                gap:16px;
+                h3{
+                    font-family: $text-normal;
+                    color:white;
+                    font-size:18px;
+                    font-weight: 300;
+                }
+                div{
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                     width: 64px;
+                     height: 64px;
+                     background-color: rgba(255, 255, 255, 0.5);
+                     border-radius: 16px;
+
+                }
+            }
+
+        }
+    }
+
+
+
+}

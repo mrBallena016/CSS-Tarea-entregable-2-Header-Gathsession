@@ -1,0 +1,161 @@
+@import url(https://fonts.googleapis.com/css?family=Roboto:400,700);
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+main .content {
+  height: 781px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+}
+main .content .informacion {
+  margin-top: 42px;
+  width: 784px;
+  height: 539px;
+  margin-bottom: 144px;
+}
+main .content .informacion .title {
+  width: 92%;
+  height: 303px;
+  font-family: "Merriweather", serif;
+  font-size: 80px;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 24px;
+}
+main .content .informacion .subtitle {
+  width: 658px;
+  height: 120px;
+  font-family: "Poppins", sans-serif;
+  font-size: 24px;
+  color: white;
+  opacity: 0.5;
+  margin-bottom: 24px;
+  line-height: 40px;
+  margin-bottom: 32px;
+}
+main .content .options {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+}
+main .content .options .btn {
+  display: inline-block;
+  font-family: "Poppins", sans-serif;
+  background-color: #DB2A6B;
+  padding: 17px 68px 17px 68px;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  text-align: center;
+  width: 240px;
+  height: 60px;
+  border-radius: 16px 16px 16px 0px;
+}
+main .content .options .btn:hover {
+  background-color: black;
+}
+main .content .options .normal {
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  color: white;
+}
+main .content .imagenes {
+  grid-row: 1/3;
+  grid-column: 2/3;
+  background-image: url(../img/ellipse_up.svg), url(../img/ellipse_back.svg);
+  background-repeat: no-repeat, no-repeat;
+  background-size: 100%, 100%;
+  background-position: 0px 59px, 246px 336px;
+  position: relative;
+}
+main .content .imagenes .personas {
+  height: 100%;
+  top: 0;
+  left: 0;
+  background-image: url(../img/black_man.svg), url(../img/asiatica.svg), url(../img/black_woman.svg), url(../img/redhair.svg), url(../img/glases_orange.svg);
+  background-position: 0px 0px, 272px 0px, 544px 136px, 0px 541px, 272px 272px;
+  background-repeat: no-repeat;
+}
+main .content .articulo {
+  display: flex;
+  gap: 48px;
+  align-items: center;
+}
+main .content .articulo article {
+  width: 190px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+main .content .articulo article h3 {
+  font-family: "Poppins", sans-serif;
+  color: white;
+  font-size: 18px;
+  font-weight: 300;
+}
+main .content .articulo article div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 64px;
+  height: 64px;
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: 16px;
+}
+
+.principal {
+  display: flex;
+}
+.principal .logo {
+  margin-top: 37px;
+  margin-bottom: 38px;
+  margin-right: 742px;
+}
+.principal .nav_principal {
+  width: 519px;
+  height: 27px;
+  margin-top: 46px;
+  margin-bottom: 47px;
+}
+.principal .nav_principal ul {
+  display: flex;
+  gap: 48px;
+  list-style: none;
+}
+.principal .nav_principal ul a {
+  position: relative;
+  text-decoration: none;
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  color: gray;
+}
+.principal .nav_principal ul a::after {
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: red;
+  transition: width 0.3s ease;
+}
+.principal .nav_principal ul a:hover::after {
+  width: 100%;
+}
+.principal .nav_principal ul a:hover {
+  color: white;
+}
+
+.page {
+  width: 1920px;
+  height: 1080px;
+  background-color: #2B2D38;
+  padding-left: 160px;
+}
+
+/*# sourceMappingURL=app.css.map */
